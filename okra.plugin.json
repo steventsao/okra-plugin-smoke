@@ -1,0 +1,13 @@
+{
+  "schema": "https://okrapdf.com/schemas/plugin/v1.json",
+  "id": "github-smoke",
+  "version": "0.1.0",
+  "kind": "facet",
+  "category": "parser",
+  "entry": "dist/backend.js",
+  "displayName": "GitHub Smoke",
+  "description": "Smoke parser facet loaded from a public GitHub URL",
+  "capabilities": ["pdf:read"],
+  "allowedHosts": [],
+  "outputs": ["canonical-parse-result", "citation-anchors"]
+}
